@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · SUFFIX CMS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-active="dashboard">
+<div class="topbar">
+  <button class="btn btn--sm" type="button" data-nav-toggle aria-expanded="false" aria-controls="side">Menu</button>
+  <a class="logo" href="index.html">SUFF/X</a>
+  <span class="pill">CMS</span>
+</div>
+<div class="app">
+  <nav id="side" class="side" aria-label="CMS"><div class="side__brand"><a class="logo" href="index.html">SUFF/X</a><span class="pill">CMS</span></div><label class="search"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr-only">Search content</span><input type="search" placeholder="Search"><kbd>⌘K</kbd></label><div class="nav"><a class="nav__link" data-key="dashboard" href="index.html" aria-current="page"><span>Dashboard</span></a><a class="nav__link" data-key="messages" href="messages.html"><span>Messages</span><span class="nav__badge"><span class="sr-only">in the last 7 days: </span>3</span></a><a class="nav__link" data-key="applicants" href="applicants.html"><span>Job applicants</span><span class="nav__badge"><span class="sr-only">in the last 7 days: </span>2</span></a></div><div class="nav"><div class="nav__label">Website pages</div><a class="nav__link" data-key="home" href="home.html"><span>Main</span></a><a class="nav__link" data-key="works" href="works.html"><span>Works</span><span class="nav__count">60</span></a><a class="nav__link" data-key="services" href="services.html"><span>Services</span><span class="nav__count">3</span></a><a class="nav__link" data-key="thoughts" href="thoughts.html"><span>Thoughts</span><span class="nav__count">73</span></a><a class="nav__link" data-key="clients" href="clients.html"><span>Clients</span><span class="nav__count">210</span></a><a class="nav__link" data-key="contact" href="contact.html"><span>Contact</span></a><a class="nav__link" data-key="culture" href="culture.html"><span>Culture</span></a><a class="nav__link" data-key="careers" href="careers.html"><span>Careers</span><span class="nav__count">6</span></a></div><div class="nav"><div class="nav__label">Footer pages</div><a class="nav__link" data-key="privacy" href="privacy.html"><span>Privacy Policy</span></a><a class="nav__link" data-key="terms" href="terms.html"><span>Terms of Use</span></a></div><div class="nav"><div class="nav__label">Library</div><a class="nav__link" data-key="team" href="team.html"><span>Team members</span><span class="nav__count">68</span></a><a class="nav__link" data-key="positions" href="positions.html"><span>Positions</span><span class="nav__count">14</span></a><a class="nav__link" data-key="industries" href="industries.html"><span>Industries</span><span class="nav__count">19</span></a></div><div class="side__foot"><a class="nav__link" data-key="settings" href="settings.html"><span>Settings</span></a><a class="nav__link" href="#">View live site <span aria-hidden="true">↗</span></a><div class="me"><span class="avatar" aria-hidden="true">A</span><span><span class="me__name">Admin</span><span class="me__role">Super admin</span></span></div></div></nav>
+
+  <main class="main">
+    <header class="page-head">
+      <div>
+        <div class="eyebrow">Wednesday, 10 December 2026</div>
+        <h1 class="title">Good afternoon, Admin</h1>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#">View site ↗</a>
+        <a class="btn btn--primary" href="work-edit.html">+ New work</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="h-create" class="stack" style="gap:12px">
+      <h2 id="h-create" class="section-label">Create</h2>
+      <div class="grid-4">
+        <a class="tile" href="work-edit.html"><span class="tile__name">New work</span><span class="tile__desc">Case study for /works</span></a>
+        <a class="tile" href="thought-edit.html"><span class="tile__name">New thought</span><span class="tile__desc">Article for /thoughts</span></a>
+        <a class="tile" href="careers.html"><span class="tile__name">New job opening</span><span class="tile__desc">Listing for /careers</span></a>
+        <a class="tile" href="clients.html"><span class="tile__name">New client</span><span class="tile__desc">Logo for /clients</span></a>
+      </div>
+    </section>
+
+    <div class="grid-3">
+      <section class="card" aria-labelledby="h-inbox">
+        <div class="card__head">
+          <h2 id="h-inbox" class="card__title">Inbox <span class="muted" style="font-weight:400">· last 7 days: 3 messages, 2 applicants</span></h2>
+          <a class="small" href="messages.html" style="font-weight:700">Open inbox →</a>
+        </div>
+        <ul class="list">
+          <li><a class="msg" href="messages.html#1">
+            <span class="msg__body"><span class="msg__from"><strong lang="th">บริษัท อรุณ เทรดดิ้ง</strong><span class="small muted">Website &amp; Application</span></span>
+            <span class="msg__text" lang="th" style="display:block">อยากปรับเว็บไซต์องค์กรใหม่ทั้งหมด พร้อมระบบ CMS ภาษาไทย/อังกฤษ</span></span>
+            <span class="msg__time">Yesterday</span></a></li>
+          <li><a class="msg" href="messages.html#2">
+            <span class="msg__body"><span class="msg__from"><strong>Sarah Chen</strong><span class="small muted">Marketing &amp; Communication</span></span>
+            <span class="msg__text" style="display:block">We need a digital strategy for our regional launch in Q2.</span></span>
+            <span class="msg__time">6 Dec</span></a></li>
+          <li><a class="msg" href="messages.html#3">
+            <span class="msg__body"><span class="msg__from"><strong lang="th">คุณวิภาวี</strong><span class="small muted">Website &amp; Application</span></span>
+            <span class="msg__text" lang="th" style="display:block">สนใจทำแอปสะสมแต้มสำหรับร้านกาแฟ 30 สาขา</span></span>
+            <span class="msg__time">3 Dec</span></a></li>
+          <li><a class="msg" href="applicants.html#1">
+            <span class="msg__body"><span class="msg__from"><strong>Daniel Park</strong><span class="small muted">Applied · UX/UI Designer</span></span>
+            <span class="msg__text" style="display:block">New job application with CV attached</span></span>
+            <span class="msg__time">8 Dec</span></a></li>
+        </ul>
+      </section>
+
+      <section class="card card__body stack" style="gap:12px" aria-labelledby="h-attn">
+        <h2 id="h-attn" class="card__title">Needs attention</h2>
+        <a class="attn attn--alert" href="careers.html"><span class="attn__tag">CAREERS · 0 OPEN</span><span class="attn__text">All 6 job openings are closed, so /careers lists no jobs</span></a>
+        <a class="attn attn--alert" href="privacy.html"><span class="attn__tag">SEO · 2 PAGES</span><span class="attn__text">Privacy Policy and Terms of Use have no meta title or description</span></a>
+        <a class="attn" href="clients.html"><span class="attn__tag">CLIENTS · 3 DUPLICATES</span><span class="attn__text">Monoshop, Nabha Foundation, YUPP are listed twice</span></a>
+      </section>
+    </div>
+
+    <section aria-labelledby="h-site" class="stack" style="gap:12px">
+      <div class="toolbar">
+        <h2 id="h-site" class="section-label">Your website · same order as the site menu</h2>
+        <span class="small muted">suffix.works</span>
+      </div>
+      <div class="grid-4">
+        <a class="tile" href="home.html"><span class="tile__serif">Main</span><span class="tile__desc">/ · Stats, featured works &amp; clients</span></a>
+        <a class="tile" href="works.html"><span class="tile__serif">Works</span><span class="tile__desc">/works · 60 live, 5 on Main</span></a>
+        <a class="tile" href="services.html"><span class="tile__serif">Services</span><span class="tile__desc">/services · 3 items</span></a>
+        <a class="tile" href="thoughts.html"><span class="tile__serif">Thoughts</span><span class="tile__desc">/thoughts · 73 published</span></a>
+        <a class="tile" href="clients.html"><span class="tile__serif">Clients</span><span class="tile__desc">/clients · 210 logos, 12 on Main</span></a>
+        <a class="tile" href="contact.html"><span class="tile__serif">Contact</span><span class="tile__desc">/contact · Address &amp; socials</span></a>
+        <a class="tile" href="culture.html"><span class="tile__serif">Culture</span><span class="tile__desc">/culture · 1 page</span></a>
+        <a class="tile" href="careers.html"><span class="tile__serif">Careers</span><span class="tile__desc">/careers · 6 openings, all closed</span></a>
+      </div>
+      <p class="small muted" style="margin:0">Prototype · <a href="menu-map.html" style="text-decoration:underline">See the full menu map</a></p>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

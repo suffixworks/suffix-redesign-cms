@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoughts · SUFFIX CMS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-active="thoughts">
+<div class="topbar">
+  <button class="btn btn--sm" type="button" data-nav-toggle aria-expanded="false" aria-controls="side">Menu</button>
+  <a class="logo" href="index.html">SUFF/X</a>
+  <span class="pill">CMS</span>
+</div>
+<div class="app">
+  <nav id="side" class="side" aria-label="CMS"><div class="side__brand"><a class="logo" href="index.html">SUFF/X</a><span class="pill">CMS</span></div><label class="search"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr-only">Search content</span><input type="search" placeholder="Search"><kbd>⌘K</kbd></label><div class="nav"><a class="nav__link" data-key="dashboard" href="index.html"><span>Dashboard</span></a><a class="nav__link" data-key="messages" href="messages.html"><span>Messages</span><span class="nav__badge"><span class="sr-only">in the last 7 days: </span>3</span></a><a class="nav__link" data-key="applicants" href="applicants.html"><span>Job applicants</span><span class="nav__badge"><span class="sr-only">in the last 7 days: </span>2</span></a></div><div class="nav"><div class="nav__label">Website pages</div><a class="nav__link" data-key="home" href="home.html"><span>Main</span></a><a class="nav__link" data-key="works" href="works.html"><span>Works</span><span class="nav__count">60</span></a><a class="nav__link" data-key="services" href="services.html"><span>Services</span><span class="nav__count">3</span></a><a class="nav__link" data-key="thoughts" href="thoughts.html" aria-current="page"><span>Thoughts</span><span class="nav__count">73</span></a><a class="nav__link" data-key="clients" href="clients.html"><span>Clients</span><span class="nav__count">210</span></a><a class="nav__link" data-key="contact" href="contact.html"><span>Contact</span></a><a class="nav__link" data-key="culture" href="culture.html"><span>Culture</span></a><a class="nav__link" data-key="careers" href="careers.html"><span>Careers</span><span class="nav__count">6</span></a></div><div class="nav"><div class="nav__label">Footer pages</div><a class="nav__link" data-key="privacy" href="privacy.html"><span>Privacy Policy</span></a><a class="nav__link" data-key="terms" href="terms.html"><span>Terms of Use</span></a></div><div class="nav"><div class="nav__label">Library</div><a class="nav__link" data-key="team" href="team.html"><span>Team members</span><span class="nav__count">68</span></a><a class="nav__link" data-key="positions" href="positions.html"><span>Positions</span><span class="nav__count">14</span></a><a class="nav__link" data-key="industries" href="industries.html"><span>Industries</span><span class="nav__count">19</span></a></div><div class="side__foot"><a class="nav__link" data-key="settings" href="settings.html"><span>Settings</span></a><a class="nav__link" href="#">View live site <span aria-hidden="true">↗</span></a><div class="me"><span class="avatar" aria-hidden="true">A</span><span><span class="me__name">Admin</span><span class="me__role">Super admin</span></span></div></div></nav>
+
+  <main class="main" style="gap:24px;max-width:1400px">
+    <header class="stack" style="gap:6px">
+      <div class="eyebrow">Website pages / Thoughts</div>
+      <div class="page-head" style="align-items:center">
+        <div class="page-head__meta">
+          <h1 class="title">Thoughts</h1>
+          <a class="small muted" href="#">suffix.works/thoughts ↗</a>
+        </div>
+        <div class="actions"><a class="btn btn--primary" href="thought-edit.html">+ New thought</a></div>
+      </div>
+    </header>
+    <div class="tabs" role="tablist" aria-label="Thoughts sections" data-tabs><button type="button" role="tab" id="tab-items" data-tab="items" aria-controls="panel-items" aria-selected="true">Articles</button><button type="button" role="tab" id="tab-intro" data-tab="intro" aria-controls="panel-intro" aria-selected="false">Page intro</button><button type="button" role="tab" id="tab-seo" data-tab="seo" aria-controls="panel-seo" aria-selected="false">SEO</button></div>
+    <div role="tabpanel" id="panel-items" aria-labelledby="tab-items">
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Filter by status" data-status-filter>
+          <button type="button" data-value="all" aria-pressed="true">All 73</button>
+          <button type="button" data-value="live" aria-pressed="false">Published 73</button>
+          <button type="button" data-value="draft" aria-pressed="false">Draft 0</button>
+          <button type="button" data-value="hidden" aria-pressed="false">Unpublished 0</button>
+        </div>
+        <div class="actions">
+          <label class="sr-only" for="q">Search thoughts</label>
+          <input id="q" class="input" type="search" placeholder="Search thoughts" data-works-search>
+          <label class="sr-only" for="cat">Category</label>
+          <select id="cat" class="select"><option>All categories</option><option>Business</option><option>Technology</option><option>Design</option><option>Marketing</option></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table" data-works>
+          <thead><tr><th scope="col" style="width:52%">Thought</th><th scope="col">Category</th><th scope="col">Status</th><th scope="col">FAQs</th><th scope="col">Created</th></tr></thead>
+          <tbody>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Brand Role in Society, Building Equity From Social Purpose</a><span class="work__th" lang="th">The Brand Framework Series: Brand Role in Society สร้างคุณค่าแบรนด์จากบทบาทต่อสังคม</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">2 Jul 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Brand Activism Model, Turning Stance Into Strategy</a><span class="work__th" lang="th">The Brand Framework Series: Brand Activism Model 6 มิติของการแสดงจุดยืนที่เปลี่ยนธุรกิจจริง</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">1 Jul 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Cultural Brand Strategy, Building Brands With Ideology</a><span class="work__th" lang="th">The Brand Framework Series: Cultural Brand Strategy สร้างแบรนด์ที่กลายเป็นสัญลักษณ์ทางวัฒนธรรม</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">30 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Primal Branding, 7 Elements That Turn Brands Into Belief Systems</a><span class="work__th" lang="th">The Brand Framework Series: Primal Branding สร้างแบรนด์ที่กลายเป็นระบบความเชื่อ</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">29 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Sensory Branding, Designing Brands Across the Five Senses</a><span class="work__th" lang="th">The Brand Framework Series: Sensory Branding ออกแบบแบรนด์ผ่านประสาทสัมผัสทั้งห้า</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">26 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Brand Experience (BXP), Designing 4 Dimensions You Can Measure</a><span class="work__th" lang="th">The Brand Framework Series: Brand Experience (BXP) ออกแบบประสบการณ์แบรนด์ที่วัดผลได้</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Customer-Based Brand Equity and the 4-layer pyramid that diagnoses brand strength</a><span class="work__th" lang="th">The Brand Framework Series: Customer-Based Brand Equity (CBBE) พีระมิดวินิจฉัยแบรนด์ในใจลูกค้า</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: The Elements of Value, a 30-Element Pyramid That Makes Value Measurable</a><span class="work__th" lang="th">The Brand Framework Series: The Elements of Value พีระมิด 30 องค์ประกอบที่วัดผลได้</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">23 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Challenger Brand Archetypes and how to change the game instead of playing theirs</a><span class="work__th" lang="th">The Brand Framework Series: Challenger Brand Archetypes ท่าทีของแบรนด์ที่ไม่ใช่ผู้นำตลาด</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">22 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: The Brand Gap and ZAG, escaping the price war through radical differentiation</a><span class="work__th" lang="th">The Brand Framework Series: The Brand Gap and ZAG ออกจากเกมเดิมด้วย Radical Differentiation</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: StoryBrand SB7 and the seven elements that make customers understand your brand instantly</a><span class="work__th" lang="th">The Brand Framework Series: StoryBrand (SB7) วางลูกค้าเป็นฮีโร่และแบรนด์เป็นผู้ชี้ทาง</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">18 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Brand Personality Spectrum and how to turn brand voice into a measurable system</a><span class="work__th" lang="th">The Brand Framework Series: Brand Personality Spectrum บุคลิกแบรนด์ที่ออกแบบและวัดได้</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">17 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: Brand DNA Model and how to decode brand identity as a system</a><span class="work__th" lang="th">The Brand Framework Series: Brand DNA Model โครงสร้างของตัวตนแบรนด์ที่ออกแบบได้</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">16 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The Brand Framework Series: The Golden Circle and why communicating from Why before What builds deeper loyalty</a><span class="work__th" lang="th">The Brand Framework Series: The Golden Circle วงกลมสามชั้นที่เปลี่ยนวิธีสื่อสารของแบรนด์</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">15 Jun 2026</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: digital project management runs on uncertainty, use FMEA to rank risks before they become problems</a><span class="work__th" lang="th">Root Cause Analysis Series: FMEA วิเคราะห์ Failure Mode และความเสี่ยงเชิงรุก</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: When Time and Resources Do Not Match Scope, Use Management Oversight</a><span class="work__th" lang="th">Root Cause Analysis Series: Management Oversight วิเคราะห์ System Gap ระดับบริหาร</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: When Digital Marketing Depends on Someone Else&#x27;s Platform, Use Parent Analysis</a><span class="work__th" lang="th">Root Cause Analysis Series: Parent Analysis ตรวจ Assumption ระดับบนที่ควรเป็น</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: Diagnosing the &quot;Fast Results&quot; Problem with Fault Tree Analysis</a><span class="work__th" lang="th">Root Cause Analysis Series: Fault Tree Analysis (FTA) top-down logic วิเคราะห์ปัญหาซับซ้อน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: The 5 Whys for untangling digital product problems</a><span class="work__th" lang="th">Root Cause Analysis Series: 5 Whys เทคนิคการถามเพื่อขุดลึกถึงต้นตอของปัญหา</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: when briefs do not deliver the real information, use Barrier Analysis to unblock marketing planning</a><span class="work__th" lang="th">Root Cause Analysis Series: Barrier Analysis ตรวจ Control ที่ควรหยุดปัญหาแต่หยุดไม่ได้</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: Change Analysis for problems that started after a change</a><span class="work__th" lang="th">Root Cause Analysis Series: Change Analysis วิเคราะห์ before/after เพื่อหาจุดเปลี่ยน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Root Cause Analysis Series: Fixing Corporate Website Delays with the Fishbone Diagram</a><span class="work__th" lang="th">Root Cause Analysis Series: Fishbone Diagram (Ishikawa) วิเคราะห์สาเหตุปัญหาแบบก้างปลา</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Apr 2025</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Understanding how AI token pricing works: the three-tier framework that decides cost</a><span class="work__th" lang="th">เข้าใจวิธีคิดราคา Token AI สำหรับธุรกิจ และ Framework 3 Tier ที่ช่วยควบคุมต้นทุน</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Deep market research for effective marketing planning, the seven-step process SUFFIX uses</a><span class="work__th" lang="th">การวิเคราะห์ตลาดเชิงลึกเพื่อวางแผนการตลาดอย่างมีประสิทธิภาพ</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Project time management and the workflow that keeps delivery on track</a><span class="work__th" lang="th">ลดความล่าช้าในการพัฒนา Digital Product ด้วยการวางแผน Project Timeline</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">17 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How to prepare for a pitch and win the work, the research and presentation discipline that decides outcomes</a><span class="work__th" lang="th">การเตรียมความพร้อมก่อนการ Pitching ให้ได้งาน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">17 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Reaching specific audiences through local social media: when local platforms beat global ones on engagement</a><span class="work__th" lang="th">การเข้าถึงกลุ่มเป้าหมายเฉพาะผ่าน Local Social Media</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">17 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How to build an MVP without overbuilding it, the seven-step process and the AI tools that cut weeks off the timeline</a><span class="work__th" lang="th">Minimum Viable Product (MVP) คืออะไร และทำไมถึงสำคัญสำหรับธุรกิจ</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">17 Dec 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How to add AI to your web app without building AI yourself: API, tokens, and the security choices to make</a><span class="work__th" lang="th">การใช้ API และ Token สำหรับเชื่อมต่อ Web App กับ AI</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">When a website builder is enough and when you actually need a custom build</a><span class="work__th" lang="th">ธุรกิจคุณควรใช้เว็บไซต์สำเร็จรูปหรือพัฒนาขึ้นเอง</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Building web animation for engaging interaction on websites and digital products</a><span class="work__th" lang="th">การสร้าง Web Animation เพื่อการโต้ตอบที่น่าสนใจบนเว็บไซต์และ Digital Product</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Seven signs your website needs a redesign and the five-step process that makes the investment pay off</a><span class="work__th" lang="th">เมื่อไหร่ที่ธุรกิจควรปรับปรุงเว็บไซต์ และปรับอย่างไรให้ได้ผลลัพธ์ที่คุ้มค่า</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Answer Engine Optimization and how to write content that AI engines like ChatGPT and Perplexity actually quote</a><span class="work__th" lang="th">ปรับแต่งเนื้อหาเว็บไซต์ให้ AI ดึงข้อมูลได้: แนวทาง AEO สำหรับธุรกิจ</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Scrum Master vs Project Manager and how the two roles actually fit together on Agile projects</a><span class="work__th" lang="th">เปรียบเทียบบทบาท Scrum Master และ Project Manager แตกต่างกันอย่างไร</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">19 Nov 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">When feedback comes from everywhere: the five-step process we use to consolidate it into a single action list</a><span class="work__th" lang="th">การรวบรวมความคิดเห็นเพื่อการสร้างและพัฒนาผลิตภัณฑ์ดิจิทัล</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">28 Oct 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Before the first commit: the four development infrastructure decisions that prevent most production bugs</a><span class="work__th" lang="th">การวางโครงสร้าง Software Development ก่อนเริ่มโปรแกรมมิ่งสำคัญอย่างไร</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">25 Oct 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How slow websites leak revenue, and how we fix them: web performance optimization end to end</a><span class="work__th" lang="th">ความสำคัญของความเร็วและการตอบสนองของเว็บไซต์ต่อความสำเร็จของธุรกิจของคุณ</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">18 Oct 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why technical documentation matters for digital product development</a><span class="work__th" lang="th">เอกสารทางเทคนิค (Technical Documentation) สำคัญอย่างไรกับการพัฒนา Digital Product</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">27 Aug 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Details and key elements of designing a cookie consent banner</a><span class="work__th" lang="th">รายละเอียดและส่วนสำคัญของการออกแบบ Cookie Consent Banner</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">27 Aug 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we run Agile Marketing when brand and agency are separate teams</a><span class="work__th" lang="th">แนวทางการเพิ่มประสิทธิภาพของ Agile Marketing ระหว่างแบรนด์และเอเจนซี่</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">27 Aug 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why &quot;the marketing budget&quot; is the wrong unit, and the five-function split we use with clients</a><span class="work__th" lang="th">สัดส่วนของการใช้งบประมาณ (Cost Structure) มีประโยชน์อย่างไรกับการเสนอแผนการตลาด</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">27 Aug 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why most email marketing campaigns fail, and the four things the ones that work do differently</a><span class="work__th" lang="th">กรณีศึกษาเกี่ยวกับการตลาดผ่านอีเมลที่มีประสิทธิภาพและไม่มีประสิทธิภาพ</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">27 Aug 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Three types of design automation that earn their place in a UI workflow: Generative, Validation, Testing</a><span class="work__th" lang="th">การใช้เทคโนโลยีเข้ามาช่วยในขั้นตอนการออกแบบ</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">5 Jul 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">One project, three audiences: how we communicate with developers, designers, and clients</a><span class="work__th" lang="th">การสื่อสารที่มีประสิทธิภาพระหว่าง นักออกแบบ นักพัฒนา และลูกค้า</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">15 May 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">When business workflow changes, the digital product has to change with it</a><span class="work__th" lang="th">เมื่อ Workflow ในธุรกิจเปลี่ยน Digital Product ก็ต้องเปลี่ยนตาม</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">15 May 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why we still start with wireframes (even when tools make it tempting to skip)</a><span class="work__th" lang="th">ทำไมการทำ Wireframe จึงมีความสำคัญกับกระบวนการออกแบบ</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">18 Mar 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The marketing tech stack, layer by layer: how we connect research, execution, and measurement</a><span class="work__th" lang="th">แอปพลิเคชันที่เราใช้สำหรับการตลาด</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">18 Mar 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why interviews aren&#x27;t enough: the role-specific work samples we use to test skills before hiring</a><span class="work__th" lang="th">การทดสอบทักษะก่อนเริ่มงานสำหรับแต่ละตำแหน่ง</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">18 Mar 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The three types of checklists we use on every project: Daily, Project, and Deliverable</a><span class="work__th" lang="th">ทำไม Checklist ถึงมีความจำเป็นในการทำงาน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">12 Mar 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Beyond the happy path: the four UI states that define professional design</a><span class="work__th" lang="th">User Interface States สร้างประสบการณ์ให้กับธุรกิจของคุณได้อย่างไร</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">12 Mar 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The design vocabulary guide: what UCD, HCD, UX, UI, and the others actually mean (and why alignment matters)</a><span class="work__th" lang="th">คำศัพท์ต่าง ๆ ที่เรามักเจอในกระบวนการออกแบบ</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Culture Fit vs Culture Add: the honest answer depends on where your team is right now</a><span class="work__th" lang="th">คุณต้องการเพื่อนร่วมงานแบบไหน สำหรับบริษัทของคุณ?</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Beyond likes and followers: the KPIs that actually drive results for digital businesses</a><span class="work__th" lang="th">การวัดผลบนธุรกิจดิจิทัล</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we prevent &quot;nobody told me&quot; on our team: the SMART framework repurposed for communication</a><span class="work__th" lang="th">เทคนิคการสื่อสารภายในทีม</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why we show clients two design directions, not one or three</a><span class="work__th" lang="th">ทำไมเราจึงเสนอแนวทางการออกแบบ 2 แนวทาง</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Accessibility isn&#x27;t a compliance checkbox: what accessible design actually requires</a><span class="work__th" lang="th">การออกแบบที่สามารถเข้าถึงได้ (Accessible Design)</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we run client meetings that actually move projects forward, and why most don&#x27;t</a><span class="work__th" lang="th">การจัดการการประชุม (Meeting Management)</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we organize project files so the team can find anything in seconds (and onboarding takes minutes, not days)</a><span class="work__th" lang="th">การจัดการกับไฟล์งาน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why project delays usually come from client inputs, not execution: the four things we chase and why</a><span class="work__th" lang="th">ทำไมเราถึงต้องตามข้อเสนอแนะ ข้อมูล รายละเอียด และองค์ประกอบต่าง ๆ จากลูกค้าของเรา</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Beyond Meta ads: the digital marketing channels we recommend when one channel isn&#x27;t enough</a><span class="work__th" lang="th">คุณมีกลยุทธ์ทางการตลาดนอกจากการซื้อโฆษณาบน Facebook ไหม?</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why? and Why not?: the two questions that shape every project we run</a><span class="work__th" lang="th">การคิดงานจากการตั้งคำถามที่ว่า “ทำไปทำไม?” และ “ทำไมจะทำไม่ได้?”</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Fact-Based Thinking: how we adapt The McKinsey Way for decisions that actually solve the problem</a><span class="work__th" lang="th">วิธีคิดและการทำงานบนพื้นฐานของ &quot;ข้อเท็จจริง&quot; ด้วย Fact-Based Thinking</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we built our company knowledge base: structure, content types, and software that actually get used</a><span class="work__th" lang="th">เราสร้างฐานความรู้สำหรับบริษัทอย่างไร</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The blind spots only outsiders see: when to bring in external digital expertise</a><span class="work__th" lang="th">ทำไมธุรกิจถึงต้องการมุมมองจากภายนอก</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Why long-form content is an asset, not just content: the case for still investing in it</a><span class="work__th" lang="th">Long-form Content สำคัญอย่างไรกับธุรกิจของคุณ</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we estimate project timelines: two timeline types, granular task breakdown, and estimates grounded in historical data</a><span class="work__th" lang="th">การบริหารเวลาและขั้นตอนในการทำงาน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">The four back-end decisions we make early: CMS, database, hosting, and APIs</a><span class="work__th" lang="th">ระบบจัดการและโครงสร้างพื้นฐาน</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Before you scale spend: how we test digital campaigns to learn what actually works</a><span class="work__th" lang="th">การทดสอบแคมเปญ (Campaign Testing)</span></th>
+          <td>Marketing</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Brand guidelines aren&#x27;t a design system: the five components we build for every digital product</a><span class="work__th" lang="th">ประโยชน์ของระบบการออกแบบ (Design System)</span></th>
+          <td>Design</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">Before we write any code: how we choose the right tech stack for a digital project</a><span class="work__th" lang="th">เราเลือกเทคโนโลยีให้ลูกค้าอย่างไร</span></th>
+          <td>Technology</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">24 Jan 2024</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">&quot;It doesn&#x27;t feel modern&quot;: why we don&#x27;t act on client comments until we know what kind of comment they are</a><span class="work__th" lang="th">ข้อเสนอแนะ vs ความคิดเห็น: วิธีแยกผลตอบรับเพื่อพัฒนางาน</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">16 Nov 2023</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How we run fully-remote at SUFFIX: the three systems that actually matter</a><span class="work__th" lang="th">การทำงานที่ไหนก็ได้ (Remote Work)</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">14 Nov 2023</td>
+        </tr>
+        <tr data-tags="live">
+          <th scope="row"><a class="work__name" href="thought-edit.html">How problems actually work: the four-axis framework we use before solving any business problem</a><span class="work__th" lang="th">แก้ปัญหาธุรกิจด้วยการทำความเข้าใจว่า &quot;ปัญหาทำงานอย่างไร&quot;</span></th>
+          <td>Business</td><td><span class="status status--live">● Published</span></td><td>4</td><td class="muted">16 Jul 2023</td>
+        </tr>
+          </tbody>
+        </table>
+        <p class="inbox__empty" data-empty hidden>No thoughts match.</p>
+      </div>
+    </div>
+    <div role="tabpanel" id="panel-intro" aria-labelledby="tab-intro">
+      <section class="panel" aria-label="Page intro"><div class="panel__head"><h2 class="panel__title">Page intro</h2></div><p class="panel__desc">The heading at the top of /thoughts.</p>
+        <div class="bi"><div class="field"><label class="field__label" for="think-en">Intro <em>· English</em></label><textarea id="think-en" class="textarea" rows="3">Our thoughts and approaches about Business, Technology, Design, and Marketing</textarea></div><div class="field"><label class="field__label" for="think-th">Intro <em>· ภาษาไทย</em></label><textarea id="think-th" class="textarea" rows="3" lang="th">กระบวนการ และมุมมองของเราเกี่ยวกับธุรกิจ การออกแบบ การตลาด และเทคโนโลยี</textarea></div></div>
+      </section>
+    </div>
+    <div role="tabpanel" id="panel-seo" aria-labelledby="tab-seo" hidden>
+      <section class="panel" aria-label="Search &amp; sharing"><div class="panel__head"><h2 class="panel__title">Search &amp; sharing</h2></div><p class="panel__desc">What Google and social apps show for this page. Keep titles under 60 and descriptions under 160 characters.</p>
+        <div class="bi">
+          <div class="field"><label class="field__label" for="mt-thoughts-en">Meta title <em>· English</em> <span id="mt-thoughts-en-c"></span></label><input id="mt-thoughts-en" class="input" value="Thoughts &amp; Insights | SUFFIX" data-count="60" data-count-out="mt-thoughts-en-c" data-mirror="serp-t"></div>
+          <div class="field"><label class="field__label" for="mt-thoughts-th">Meta title <em>· ภาษาไทย</em> <span id="mt-thoughts-th-c"></span></label><input id="mt-thoughts-th" class="input" lang="th" value="บทความและมุมมอง | SUFFIX" data-count="60" data-count-out="mt-thoughts-th-c"></div>
+        </div>
+        <div class="bi">
+          <div class="field"><label class="field__label" for="md-thoughts-en">Meta description <em>· English</em> <span id="md-thoughts-en-c"></span></label><textarea id="md-thoughts-en" class="textarea" rows="3" data-count="160" data-count-out="md-thoughts-en-c" data-mirror="serp-d">Insights from SUFFIX on business, technology, design, and marketing, covering how we plan, build, and run digital projects, drawn from real client work.</textarea></div>
+          <div class="field"><label class="field__label" for="md-thoughts-th">Meta description <em>· ภาษาไทย</em> <span id="md-thoughts-th-c"></span></label><textarea id="md-thoughts-th" class="textarea" rows="3" lang="th" data-count="160" data-count-out="md-thoughts-th-c">มุมมองและแนวคิดจาก SUFFIX เรื่องธุรกิจ เทคโนโลยี ดีไซน์ และการตลาด ว่าด้วยวิธีวางแผน ออกแบบ และพัฒนาโปรเจกต์ดิจิทัล จากประสบการณ์งานจริง</textarea></div>
+        </div>
+        <div class="serp" aria-label="Google preview"><span class="small muted">Google preview · English</span><span class="serp__url">suffix.works › en › thoughts</span><span class="serp__title" id="serp-t"></span><span class="serp__desc" id="serp-d"></span></div><div class="field"><span class="field__label">Social share image <span>1200 × 630 · used when the page is shared on LINE, Facebook, LinkedIn</span></span><div class="drop">Drop an image here or <button type="button" class="link-btn" data-toast="Prototype: upload is not wired up">choose a file</button></div></div>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
